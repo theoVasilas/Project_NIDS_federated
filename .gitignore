@@ -1,0 +1,14 @@
+datasets/
+Report/
+.conda/
+prompts_Chat/
+
+Flower_sim/NIDS-FEDS/datasets/
+Flower_sim/NIDS-FEDS/outputs/
+Flower_sim/NIDS-FEDS/results/
+Flower_sim/NIDS-FEDS/wandb/
+
+*.pt
+*.npz
+*.pyc
+__pycache__/
